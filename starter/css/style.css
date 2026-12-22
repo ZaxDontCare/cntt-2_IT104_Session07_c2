@@ -1,0 +1,22 @@
+body {
+  font-family: 'Exo 2', Arial, sans-serif;
+  line-height: 1.5;
+  color: #22303a;
+  background-color: #f3f7f8;
+}
+
+.cover {
+  height: 100vh;
+}
+
+.cover h1 {
+  font-size: 2.5rem;
+}
+
+.lead {
+  width: 75%;
+}
+
+table {
+  width: 100%;
+}
